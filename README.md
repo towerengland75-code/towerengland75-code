@@ -36,6 +36,12 @@ Live Demo: https://clearcv-ai.onrender.com/
 
 Repository: https://github.com/towerengland75-code/clearcv-ai-resume-analyzer
 
+3. AYWON Solution — Experimental Computer Vision
+
+An experimental hand-motion analysis and handwriting recognition project using MediaPipe, JavaScript and user-trained motion patterns.
+
+- "View Repository" (https://github.com/towerengland75-code/Aywon)
+- "Launch Live Demo" (https://towerengland75-code.github.io/Aywon/)
 ---
 
 🧠 Areas of Interest
