@@ -1,3 +1,4 @@
+![Aayush Rangotha — Engineering Portfolio](profile-banner.png)
 Aayush Rangotha
 
 Aspiring Engineer | Technology Enthusiast | Independent Builder
